@@ -10,12 +10,11 @@ PATHFINDER v4 - 비밀 메뉴 추가
 
 원하는 이미지로 바꾸는 방법
 1. 원하는 이미지를 JPG로 준비
-2. 파일명을 secret-image.jpg 로 변경
-3. GitHub 저장소의 기존 secret-image.jpg를 새 이미지로 교체
-4. Commit changes
-5. GitHub Pages 새로고침
+2. Commit changes
+3. GitHub Pages 새로고침
 
 기존 기능
 - 학과 찾기 25문항
 - 대학 찾기 고1 / 고2
 - 53개 대학 개별 참고 등급 범위
+https://frogertf2.github.io/Pathfinder-c4/
